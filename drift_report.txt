@@ -1,0 +1,17 @@
+
+data drift detection report
+
+ks-test results:
+- drift detected in features f1 and f2 (p < 0.05)
+
+model degradation:
+- reference accuracy: 1.000
+- current accuracy: 0.757
+- degradation: 24.3%
+
+concept drift:
+- accuracy after concept drift: 0.000
+
+conclusion:
+- data drift and concept drift detected
+- model requires retraining
